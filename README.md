@@ -1,5 +1,7 @@
 # Ergin Lab — Mini Web Deneyleri
 
+**Geliştiren: Ergin Kaplan** · [GitHub @eerrgin](https://github.com/eerrgin) · [Kişisel profil](https://eerrgin.github.io/ergin-kaplan/)
+
 Küçük web deneylerini tek yerde topladığım kişisel öğrenme deposu. Her deney düz HTML, CSS ve JavaScript ile yazıldı; framework veya kopyalanmış bir şablon gerektirmez.
 
 ## Deneyler
